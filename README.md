@@ -64,3 +64,11 @@ Title: The Alchemist
 Author: Paulo Coelho
 Book added successfully.
 ```
+
+## Contributing
+
+Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+This project is open source under the [MIT License](LICENSE).

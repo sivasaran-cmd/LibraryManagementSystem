@@ -1,0 +1,12 @@
+# Compiled output
+*.class
+
+# Runtime data created by the app
+data/
+src/data/
+
+# IDE / OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
